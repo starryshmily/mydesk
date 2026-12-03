@@ -6,7 +6,7 @@ Mydesk 是星空梦韵制作的 macOS 桌面收纳工具。把桌面文件分进
 
 ## 下载
 
-前往 [GitHub Releases](https://github.com/starryshmily/mydesk/releases/latest)，在 Assets 中下载 `mydesk-1.0.2.zip`。解压后把 `mydesk.app` 拖进「应用程序」。
+前往 [GitHub Releases](https://github.com/starryshmily/mydesk/releases/latest)，在 Assets 中下载 `mydesk-1.0.3.zip`。解压后把 `mydesk.app` 拖进「应用程序」。
 
 - 目前提供 Apple 芯片（M 系列）版本，需要 macOS 14 或更新版本。
 - 液态玻璃外观需要 macOS 26 或更新版本。
@@ -22,7 +22,7 @@ Mydesk 是星空梦韵制作的 macOS 桌面收纳工具。把桌面文件分进
 ## 作者与反馈
 
 作者：星空梦韵  
-[哔哩哔哩](https://space.bilibili.com/351491303?spm_id_from=333.337.0.0) · [通过邮件联系](mailto:2947846270@qq.com)
+[哔哩哔哩](https://space.bilibili.com/351491303) · [通过邮件联系](mailto:2947846270@qq.com)
 
 **本软件承诺永久免费。** 如果您付费购买，请向作者反馈并及时联系卖家退款。
 
